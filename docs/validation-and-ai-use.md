@@ -59,7 +59,14 @@ Clean-copy rehearsal on the build machine, Darwin 26.6.2 arm64, Python 3.13.1. C
 
 ## Student-owned and submission evidence
 
-- Locked Changed-Input Record pending student evidence. Preserve your own AI-closed timestamp, starting commit, single input and old/new values, directional and decision predictions, subsequent execution, before/after output, and diagnosis. The engineering case above does not count for this requirement.
+- **Locked Changed-Input Record (student-owned, AI-closed template):** Preserve your own AI-closed timestamp, starting commit, single input and old/new values, directional and decision predictions, subsequent execution, before/after output, and diagnosis. The engineering case above does not count for this requirement.
+  - **AI-closed timestamp:** `2026-12-1 2:00pm EST`
+  - **Starting commit:** `16bcc9d`
+  - **Single input changed (old → new):** `wacc in data/model_inputs.json: .095 → .12`
+  - **Pre-execution directional & decision prediction:** `I expect the DCF valuation to decrease as well as the portfolio weight. Required return will increase. If this were the case I would likely decide to defer. `
+  - **Command executed:** `cd /Users/joshclawson/Projects/FIN43900-Capstone && python3 run.py`
+  - **Before → after output:** `Base DCF $230.21->$160.15, Direct sleeve entry trigger $195.68->$136.12, valuation range unchanged, Gate and etf unchanged`
+  - **Diagnosis:** `DCF and entry trigger were lowered because raising wacc discounts all future cash flows more heavily. This cuts both the enterprise value as well as into any returns on the 15% discounted price. Terminal share value dropped due to the terminal cash flows are divided by a larger denominator so the terminal present value shrinks a lot faster than the 5 year cash flows. The valuation range stayed the same because the scenarios pull from driver bounds not base drivers. Portfolio weight didnt change and neither did require return because the lower entry gate was still failed and the weights stayed the same with 0% MSFT and 60% SGOV / 40% SPGM`
 - Fresh Case and no-AI defense remain student-owned. Keep Editions A and B for personal comparison. Record the three actual videos and reconcile corrected captions and text transcripts against the memo and output.
 - Local files and local rehearsal are available. Repository host access, raw-source redistribution clearance for anything added later, independent cold run, video playback, manifest freeze, and Brightspace receipt remain open. Confirm the assignment header and manifest template before final submission.
 
