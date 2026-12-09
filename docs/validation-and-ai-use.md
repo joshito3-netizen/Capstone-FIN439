@@ -62,3 +62,9 @@ Clean-copy rehearsal on the build machine, Darwin 26.6.2 arm64, Python 3.13.1. C
 - Locked Changed-Input Record pending student evidence. Preserve your own AI-closed timestamp, starting commit, single input and old/new values, directional and decision predictions, subsequent execution, before/after output, and diagnosis. The engineering case above does not count for this requirement.
 - Fresh Case and no-AI defense remain student-owned. Keep Editions A and B for personal comparison. Record the three actual videos and reconcile corrected captions and text transcripts against the memo and output.
 - Local files and local rehearsal are available. Repository host access, raw-source redistribution clearance for anything added later, independent cold run, video playback, manifest freeze, and Brightspace receipt remain open. Confirm the assignment header and manifest template before final submission.
+
+## Revision follow-up
+
+With identical archived estimates, finer grids reduced the maximum weight move from 25 points to 22.5 points at 2.5-point spacing and 23 points at 1-point spacing. Each exceeds 20 points. See the [grid results](../outputs/grid-sensitivity.md). This isolates discretization from estimation-window choice; it does not establish a market regime change.
+
+The [common-cutoff revision](common-cutoff-revision.md) adds estimated MSFT covariance, direct optimization and the SPGM look-through cap. State Street reported 3.01% MSFT in SPGM for December 7. The revised code has fixture validation. A verified point-in-time return panel, refreshed issuer model, and live December ALFRED vintage run remain open. The archived finance recommendation and launch-post claims therefore remain tied to the September replay.

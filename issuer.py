@@ -455,8 +455,8 @@ def reverse_dcf_growth_shift(h: dict[str, float], base: Drivers, target_price: f
     }
 
 
-def run_analysis(overrides: dict[str, Any] | None = None) -> dict[str, Any]:
-    inputs = load_inputs()
+def run_analysis(overrides: dict[str, Any] | None = None, *, input_path: Path = INPUT_PATH) -> dict[str, Any]:
+    inputs = load_inputs(input_path)
     h = inputs["historical"]
     base = drivers_from_dict(inputs["base_drivers"])
     overrides = overrides or {}

@@ -23,3 +23,9 @@ Open [the visible executed output](outputs/visible-output.md) for the assumption
 - [Data provenance](docs/data-provenance.md) links sources and describes the replay dates, assumptions, and known limitations.
 
 The September quote, portfolio window and rate observation have different dates. The system reports them explicitly. December use requires a refreshed common cutoff, verified estimates, ETF look-through, and a tested MSFT risk estimate. There is no automatic adoption or execution.
+
+## Decision-use revision
+
+The [common-cutoff revision](docs/common-cutoff-revision.md) documents the verified SPGM holding, source requirements and run command for the five-asset optimizer. The archived replay above remains the submission reference until a complete verified packet is available. The [archived grid comparison](outputs/grid-sensitivity.md) shows that the stability breach persists at 2.5- and 1-point resolutions.
+
+Run `python3 -m unittest -v` for automated checks.

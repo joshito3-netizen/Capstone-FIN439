@@ -24,7 +24,7 @@ DEFAULT_COST_BPS = 20.0
 def validate_weights(weights: Mapping[str, float]) -> None:
     """Require one long-only weight per asset and a 100% total."""
 
-    if set(weights) != set(ASSETS):
+    if set(weights) not in (set(ASSETS), {*ASSETS, "MSFT"}):
         raise ValueError("Weights must include every asset exactly once.")
     if any(weight < 0.0 for weight in weights.values()):
         raise ValueError("Weights must be long-only.")
@@ -35,6 +35,7 @@ def validate_weights(weights: Mapping[str, float]) -> None:
 def covariance_matrix(estimates: Mapping[str, object]) -> dict[str, dict[str, float]]:
     """Convert volatilities and correlations into a covariance matrix."""
 
+    assets = estimates["volatilities"]
     volatilities = estimates["volatilities"]
     correlations = estimates["correlations"]
     return {
@@ -44,9 +45,9 @@ def covariance_matrix(estimates: Mapping[str, object]) -> dict[str, dict[str, fl
                 * volatilities[asset]
                 * volatilities[other]
             )
-            for other in ASSETS
+            for other in assets
         }
-        for asset in ASSETS
+        for asset in assets
     }
 
 
@@ -77,15 +78,15 @@ def portfolio_metrics(
 
     expected_returns = estimates["expected_returns"]
     covariance = covariance_matrix(estimates)
-    gross_return = sum(weights[asset] * expected_returns[asset] for asset in ASSETS)
+    gross_return = sum(weights[asset] * expected_returns[asset] for asset in weights)
     variance = sum(
         weights[asset] * weights[other] * covariance[asset][other]
-        for asset in ASSETS
-        for other in ASSETS
+        for asset in weights
+        for other in weights
     )
     reserve_weight = sum(weights[asset] for asset in RESERVE_ASSETS)
     turnover = 0.5 * sum(
-        abs(weights[asset] - BENCHMARK_WEIGHTS[asset]) for asset in ASSETS
+        abs(weights[asset] - BENCHMARK_WEIGHTS.get(asset, 0.0)) for asset in weights
     )
     transaction_cost = turnover * cost_bps / 10_000.0
     net_return = gross_return - transaction_cost
@@ -120,19 +121,21 @@ def baseline_portfolios(estimates: Mapping[str, object]) -> dict[str, dict[str, 
     }
 
 
-def grid_weights(step: float = GRID_STEP):
+def grid_weights(step: float = GRID_STEP, assets=ASSETS):
     """Yield every long-only portfolio on an exact fixed-weight grid."""
 
+    if not 0.0 < step <= 1.0:
+        raise ValueError("Grid step must be in (0, 1].")
     units = round(1.0 / step)
-    if step <= 0.0 or not isclose(units * step, 1.0, abs_tol=1e-12):
+    if not isclose(units * step, 1.0, abs_tol=1e-12):
         raise ValueError("Grid step must divide 100% into equal whole units.")
-    for dividers in combinations(range(units + len(ASSETS) - 1), len(ASSETS) - 1):
-        boundaries = (-1, *dividers, units + len(ASSETS) - 1)
+    for dividers in combinations(range(units + len(assets) - 1), len(assets) - 1):
+        boundaries = (-1, *dividers, units + len(assets) - 1)
         counts = [
             boundaries[index + 1] - boundaries[index] - 1
-            for index in range(len(ASSETS))
+            for index in range(len(assets))
         ]
-        yield {asset: count / units for asset, count in zip(ASSETS, counts)}
+        yield {asset: count / units for asset, count in zip(assets, counts)}
 
 
 def search_lowest_risk(
@@ -141,11 +144,16 @@ def search_lowest_risk(
     minimum_reserve: float = MINIMUM_RESERVE,
     cost_bps: float = DEFAULT_COST_BPS,
     step: float = GRID_STEP,
+    *,
+    assets=ASSETS,
+    allowed=None,
 ) -> dict[str, object] | None:
     """Find the lowest-volatility grid portfolio that passes every rule."""
 
     best = None
-    for weights in grid_weights(step):
+    for weights in grid_weights(step, assets):
+        if allowed is not None and not allowed(weights):
+            continue
         metrics = portfolio_metrics(
             weights, estimates, objective_return, minimum_reserve, cost_bps
         )
