@@ -1,0 +1,15 @@
+item,required,location_or_url,title,duration_or_as_of,timestamp_index,access_checked,frozen_or_commit_id,notes
+Research evolution,no,,Editions retained privately,,,no,,Not required
+Repository,yes,.,Integrated FIN 43900 Capstone,,,no,,Local; replace with hosted URL
+Visible executed output,yes,outputs/visible-output.md,Committee output,,,no,,Local; replace with hosted permalink
+Decision memo or deck,yes,docs/decision-memo.md,Committee decision memo,,,no,,Local; replace with hosted permalink
+Validation and AI use,yes,docs/validation-and-ai-use.md,Validation record,,,no,,Student evidence pending
+Video 1,yes,,Build and checked AI output,,,no,,YouTube URL and timestamps pending
+Transcript Video 1,yes,,Corrected transcript for video 1,,,no,,Pending recording
+Video 2,yes,,Architecture and validation,,,no,,YouTube URL and timestamps pending
+Transcript Video 2,yes,,Corrected transcript for video 2,,,no,,Pending recording
+Video 3,yes,,Committee presentation,,,no,,YouTube URL and timestamps pending
+Transcript Video 3,yes,,Corrected transcript for video 3,,,no,,Pending recording
+Optional deployed output,no,,Local replay provided,,,no,,Optional
+Launch-post draft,yes,docs/launch-post-draft.md,From a Microsoft Valuation to a Portfolio Decision,,,no,,Draft
+AI-component pointer,yes,ai_review.py,Evidence selection and rendering,,,no,,Validation in docs/validation-and-ai-use.md

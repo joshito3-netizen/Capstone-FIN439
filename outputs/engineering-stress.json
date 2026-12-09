@@ -1,0 +1,37 @@
+{
+  "decision_date": "2026-12-08",
+  "issuer_date": "2026-09-09",
+  "replay_date": "2026-09-30",
+  "case": "synthetic quote stress",
+  "price": 190.0,
+  "base_value": 230.21066205396866,
+  "range": [
+    112.21338154521703,
+    356.33164656642975
+  ],
+  "entry": 195.67906274587335,
+  "terminal_ev_share": 0.8095808582361295,
+  "eligible": true,
+  "weights": {
+    "SGOV": 0.6,
+    "SCHR": 0.0,
+    "USIG": 0.0,
+    "SPGM": 0.35000000000000003,
+    "MSFT": 0.05
+  },
+  "net_return": 0.06732011860326864,
+  "volatility": 0.061498860467485844,
+  "window_weights": {
+    "SGOV": 0.85,
+    "SCHR": 0.0,
+    "USIG": 0.0,
+    "SPGM": 0.15
+  },
+  "window_change": 0.25,
+  "dgs10_pct": 5.26,
+  "dgs10_date": "2026-09-29",
+  "dgs10_threshold": 5.0,
+  "replay_action": "Test 5% direct MSFT in paper portfolio",
+  "current_action": "DEFER new capital and keep direct MSFT at 0%",
+  "system_disposition": "REVISE before decision use"
+}
