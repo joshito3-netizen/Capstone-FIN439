@@ -11,5 +11,5 @@ Transcript Video 2,yes,,Corrected transcript for video 2,,,no,,Pending recording
 Video 3,yes,,Committee presentation,,,no,,YouTube URL and timestamps pending
 Transcript Video 3,yes,,Corrected transcript for video 3,,,no,,Pending recording
 Optional deployed output,no,,Local replay provided,,,no,,Optional
-Launch-post draft,yes,docs/launch-post-draft.md,From a Microsoft Valuation to a Portfolio Decision,,,no,,Draft
+Launch-post draft,yes,docs/submission/launch-post-draft.md,From a Microsoft Valuation to a Portfolio Decision,,,no,,Draft
 AI-component pointer,yes,ai_review.py,Evidence selection and rendering,,,no,,Validation in docs/validation-and-ai-use.md

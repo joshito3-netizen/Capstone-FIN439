@@ -19,8 +19,9 @@ Open [the visible executed output](outputs/visible-output.md) for the assumption
 
 - [Issuer engine](issuer.py) reuses the Project 1 five-year FCFF DCF, enterprise-to-equity bridge, and downside/base/upside scenarios.
 - [Portfolio engine](portfolio.py) reuses the Project 2 low-volatility grid search and mandate. It reads derived inputs via [the integration](run.py). The direct MSFT sleeve draws from SPGM only when the issuer valuation gate passes and the paper allocation remains feasible.
-- [Committee memo](docs/decision-memo.md), [validation and AI use](docs/validation-and-ai-use.md), and [manifest](docs/project-submission-manifest.csv) document the decision and evidence.
+- [Committee memo](docs/decision-memo.md) and [validation and AI use](docs/validation-and-ai-use.md) document the decision and evidence.
 - [Data provenance](docs/data-provenance.md) links sources and describes the replay dates, assumptions, and known limitations.
+- [Submission checklist](docs/submission/project-submission-manifest.csv), [recording notes](docs/submission/video-recording-notes.md), and [launch post draft](docs/submission/launch-post-draft.md) are grouped in `docs/submission/`. Manifest paths are relative to the repository root.
 
 The September quote, portfolio window and rate observation have different dates. The system reports them explicitly. December use requires a refreshed common cutoff, verified estimates, ETF look-through, and a tested MSFT risk estimate. There is no automatic adoption or execution.
 
