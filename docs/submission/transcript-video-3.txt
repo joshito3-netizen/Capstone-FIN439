@@ -1,0 +1,19 @@
+Hi, I'm Josh Clawson. OpenAI Codex and Gemini assisted with analysis and drafting for this project, and this presentation is for education, not investment advice.
+
+My recommendation to the investment committee for December 8, 2026 is twofold: defer new capital and keep direct Microsoft at 0%, and revise the system before decision use. In the meantime, we should maintain our 60% SGOV / 40% SPGM paper reference and approve a paper-only validation cycle before any live allocation vote.
+
+Here is the evidence driving that call. First, on valuation: our September 9 DCF puts Microsoft at $230.21 per share with a wide $112.21–$356.33 scenario range and 81.0% of enterprise value in terminal cash flows. Against the $491.65 market snapshot, Microsoft sits well above our 15%-discount entry trigger of $195.68.
+
+Second, on the portfolio: while our 59-return paper reference (60% SGOV / 40% SPGM) delivers 6.74% net return at 6.02% volatility, the shorter 36-return window swings to 85% SGOV / 15% SPGM—a 25-percentage-point move that breaches our 20-point stability limit. Third, our archived rate card shows 5.26% on September 29, above the 5.00% high-rate review threshold.
+
+Going forward, our direct entry rule is a refreshed-price trigger: Microsoft's current unadjusted share price must trade at least 15% below a refreshed base DCF before opening a 0–5% direct paper sleeve funded from SPGM.
+
+Before we bring this back for a second vote, we need four concrete items:
+1. A refreshed, common cutoff across Microsoft's filings and quote, point-in-time ETF returns, and a reproducible ALFRED Treasury vintage—our December 7–8 partial refresh showed ALFRED DNS failed and the ETF panel still needs a clean cutoff.
+2. ETF look-through, since State Street reported on December 7 that SPGM already holds 3.01% Microsoft—meaning our 40% SPGM baseline already holds 1.20% indirect MSFT exposure.
+3. Measured MSFT covariance against the four ETFs rather than an assumed unit beta and 25% independent residual risk.
+4. Re-tested window stability under the refreshed estimates.
+
+For ongoing monitoring, the analyst should review this monthly, after quarterly earnings, upon any trigger crossing, or after a material funding change—and keep the deferral in place whenever data is stale, base feasibility fails, weight shifts exceed 20 points, or high-rate estimates lack review.
+
+To close, I ask the committee to keep December capital deferred at 0% direct Microsoft and approve a paper-only validation cycle while we complete those four system revisions.

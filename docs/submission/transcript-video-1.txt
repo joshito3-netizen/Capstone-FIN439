@@ -1,0 +1,11 @@
+Hi, I'm Josh Clawson. OpenAI Codex and Gemini assisted with development, testing, and documentation for this project, and this is strictly for education, not investment advice.
+
+This capstone integrates my Project 1 Microsoft DCF model in issuer.py with my Project 2 low-volatility ETF optimizer in portfolio.py. I kept the core financial engines deterministic and personally reviewed the reused equations, unit conventions, and output reconciliation against the original projects.
+
+Here is the AI component. Notice that AI does not calculate any numbers or make trade decisions. data/ai-selection.json only holds three IDs—disposition, freshness, and stability—and ai_review.py maps those IDs to pre-verified strings pulled directly from outputs/visible-output.json.
+
+To prove the guardrails work, I'm running test_capstone.py in Terminal. In AiReviewGuardrailTests, you can see that if an AI response tries to inject a trade instruction like buy_msft_now, duplicate an ID, omit freshness or disposition, or return free prose, render_selection() raises an error and withholds the AI brief.
+
+When I run python3 ai_review.py in Terminal, it prints the three accepted bullets: REVISE before decision use, the Sept 9 / Sept 30 freshness warning with DEFER new capital, and the 25% of NAV window move. Comparing those side by side with outputs/visible-output.md in Wing, every date and figure matches the deterministic report.
+
+That freshness check drives the recommendation: because our inputs are from September while the committee date is December 8, we cannot approve real capital. Finally, for AI edits I personally rechecked: I verified the Dec 7–8 partial refresh math in docs/data-provenance.md, reviewed the test_capstone.py boundary assertions, and confirmed my own changed-input record in docs/validation-and-ai-use.md.
