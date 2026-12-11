@@ -1,15 +1,15 @@
 item,required,location_or_url,title,duration_or_as_of,timestamp_index,access_checked,frozen_or_commit_id,notes
 Research evolution,no,,Editions retained privately,,,no,,Not required
-Repository,yes,https://github.com/joshito3-netizen/Capstone-FIN439,Integrated FIN 43900 Capstone,2026-12-08,,pending,5ff4112,Hosted repository; verify public access
-Visible executed output,yes,https://github.com/joshito3-netizen/Capstone-FIN439/blob/5ff4112/outputs/visible-output.md,Committee output,2026-12-08,,pending,5ff4112,September replay reference
-Decision memo or deck,yes,https://github.com/joshito3-netizen/Capstone-FIN439/blob/5ff4112/docs/decision-memo.md,Committee decision memo,2026-12-08,,pending,5ff4112,December 8 committee memo
-Validation and AI use,yes,https://github.com/joshito3-netizen/Capstone-FIN439/blob/5ff4112/docs/validation-and-ai-use.md,Validation record,2026-12-09,,pending,5ff4112,Includes AI-closed Changed-Input Record
-Video 1,yes,https://youtu.be/Rce3-phFGJ4,Build and checked AI output,2026-12-09,,pending,,YouTube URL added; add MM:SS duration and timestamps
-Transcript Video 1,yes,,Corrected transcript for video 1,,,no,,Add transcript file/URL after caption cleanup
-Video 2,yes,https://youtu.be/uvL1f-HVHYQ,Architecture and validation,2026-12-09,,pending,,YouTube URL added; add MM:SS duration and timestamps
-Transcript Video 2,yes,,Corrected transcript for video 2,,,no,,Add transcript file/URL after caption cleanup
-Video 3,yes,https://youtu.be/0qi_iwrUcRU,Committee presentation,04:30,,pending,,YouTube URL added; add timestamps
-Transcript Video 3,yes,,Corrected transcript for video 3,,,no,,Add transcript file/URL after caption cleanup
+Repository,yes,https://github.com/joshito3-netizen/Capstone-FIN439,Integrated FIN 43900 Capstone,2026-12-08,,Yes,5ff4112,Hosted repository; public access verified
+Visible executed output,yes,https://github.com/joshito3-netizen/Capstone-FIN439/blob/5ff4112/outputs/visible-output.md,Committee output,2026-12-08,,Yes,5ff4112,September replay reference
+Decision memo or deck,yes,https://github.com/joshito3-netizen/Capstone-FIN439/blob/5ff4112/docs/decision-memo.md,Committee decision memo,2026-12-08,,Yes,5ff4112,December 8 committee memo
+Validation and AI use,yes,https://github.com/joshito3-netizen/Capstone-FIN439/blob/5ff4112/docs/validation-and-ai-use.md,Validation record,2026-12-09,,Yes,5ff4112,Includes AI-closed Changed-Input Record
+Video 1,yes,https://youtu.be/Rce3-phFGJ4,Build and checked AI output,03:30,,Yes,,YouTube video uploaded
+Transcript Video 1,yes,https://github.com/joshito3-netizen/Capstone-FIN439/blob/3ca24bd/docs/submission/transcript-video-1.txt,Corrected transcript for video 1,03:30,,Yes,3ca24bd,Plain-text transcript
+Video 2,yes,https://youtu.be/uvL1f-HVHYQ,Architecture and validation,06:12,,Yes,,YouTube video uploaded
+Transcript Video 2,yes,https://github.com/joshito3-netizen/Capstone-FIN439/blob/3ca24bd/docs/submission/transcript-video-2.txt,Corrected transcript for video 2,06:12,,Yes,3ca24bd,Plain-text transcript
+Video 3,yes,https://youtu.be/0qi_iwrUcRU,Committee presentation,04:30,,Yes,,YouTube video uploaded
+Transcript Video 3,yes,https://github.com/joshito3-netizen/Capstone-FIN439/blob/3ca24bd/docs/submission/transcript-video-3.txt,Corrected transcript for video 3,04:30,,Yes,3ca24bd,Plain-text transcript
 Optional deployed output,no,,Local replay provided,,,no,,Optional
-Launch-post draft,yes,https://github.com/joshito3-netizen/Capstone-FIN439/blob/5ff4112/docs/submission/launch-post-draft.md,From a Microsoft Valuation to a Portfolio Decision,2026-12-08,,pending,5ff4112,Draft
-AI-component pointer,yes,https://github.com/joshito3-netizen/Capstone-FIN439/blob/5ff4112/ai_review.py,Evidence selection and rendering,2026-12-08,,pending,5ff4112,Validation in docs/validation-and-ai-use.md
+Launch-post draft,yes,https://github.com/joshito3-netizen/Capstone-FIN439/blob/5ff4112/docs/submission/launch-post-draft.md,From a Microsoft Valuation to a Portfolio Decision,2026-12-08,,Yes,5ff4112,Draft
+AI-component pointer,yes,https://github.com/joshito3-netizen/Capstone-FIN439/blob/5ff4112/ai_review.py,Evidence selection and rendering,2026-12-08,,Yes,5ff4112,Validation in docs/validation-and-ai-use.md
